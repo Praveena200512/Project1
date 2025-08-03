@@ -1,0 +1,98 @@
+body{
+    color: black;
+    font-size: 25px;
+}
+
+header{
+    background-color: #333;
+    height: 80px;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    padding-top: 40px;
+}
+
+nav{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    height: 30px;
+}
+
+a{
+    padding-bottom: 10px;
+    margin-left:20px;
+    font-size: 18px;
+}
+
+a:hover{
+    border: 0.5px solid white;
+}
+
+h1{
+    color: black;
+}
+
+main{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.project-1 p{
+    margin-left: 15px;
+}
+
+.project-1{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.project-2 p{
+    margin-left: 15px;
+}
+
+.project-2{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.project-3 p{
+    margin-left: 15px;
+}
+
+.project-3{
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.projects{
+    gap: 10px;
+}
+
+h3{
+    margin-left: 15px;
+}
+
+input{
+    width: 100%;
+    height: 30px;
+    font-size: 14px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+button{
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    width: 70px;
+    text-align: center;
+}
+
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
